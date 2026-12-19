@@ -44,6 +44,62 @@ padding: 20px;
 box-sizing: border-box;
 }
 
+/* Tablet screen */
+@media screen and (max-width: 768px) {
+
+ h1 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    a {
+        font-size: 26px;
+        padding: 9px 15px;
+        margin-left: 0;
+    }
+
+    a:hover {
+        font-size: 28px;
+    }
+
+    .button-container {
+        gap: 15px;
+    }
+}
+
+/* Mobile screen */
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 22px;
+        padding: 0 10px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    a {
+        font-size: 20px;
+        padding: 8px 16px;
+        margin-left: 0;
+        border-width: 3px;
+    }
+
+    a:hover {
+        font-size: 22px;
+    }
+
+    .button-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+}
+
 </style>
 </head>
 <body>
